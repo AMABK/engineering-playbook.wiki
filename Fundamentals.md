@@ -91,4 +91,7 @@ These status codes represent that the client has raised a faulty request.
 
 503 Service Unavailable indicates that the server is down or unavailable to receive and process the request. Mostly if the server is undergoing maintenance.
 
-Additional Resources
+# Additional Resources
+[Google API Design guide](https://cloud.google.com/apis/design/)
+[Best Practices in API Design](https://swaggerhub.com/blog/api-design/api-design-best-practices/)
+[API Design Guidelines](https://hackernoon.com/restful-api-designing-guidelines-the-best-practices-60e1d954e7c9)
